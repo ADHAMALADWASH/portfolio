@@ -256,7 +256,7 @@
       <div class="stat-row">
         <div class="stat"><div class="num">3.85</div><div class="label">GPA / 4.0</div></div>
         <div class="stat"><div class="num">3</div><div class="label">Internships</div></div>
-        <div class="stat"><div class="num">11+</div><div class="label">Projects</div></div>
+        <div class="stat"><div class="num">12+</div><div class="label">Projects</div></div>
         <div class="stat"><div class="num">7</div><div class="label">Certifications</div></div>
       </div>
     </div>
@@ -274,7 +274,7 @@
     </div>
     <div class="focus-list reveal">
       <div class="focus-item"><div class="dot"></div><div><strong>Embedded & IoT Systems</strong><span>ESP32, Arduino, WebSocket, sensor integration, real-time control</span></div></div>
-      <div class="focus-item"><div class="dot"></div><div><strong>Industrial Automation</strong><span>PLC programming (Siemens, Schneider, WECON, Kinco), VFD/motor drives</span></div></div>
+      <div class="focus-item"><div class="dot"></div><div><strong>Industrial Automation</strong><span>PLC programming (Siemens, Schneider, WECON, Kinco), PID control, VFD/motor drives</span></div></div>
       <div class="focus-item"><div class="dot"></div><div><strong>EV & Automotive Systems</strong><span>Battery management, OBD diagnostics, charging systems, inverters</span></div></div>
       <div class="focus-item"><div class="dot"></div><div><strong>Data Science & ML</strong><span>Python pipelines, forecasting models, dashboards, anomaly detection</span></div></div>
     </div>
@@ -313,7 +313,7 @@
       <a href="mailto:adhamaladwash71@gmail.com" class="btn btn-primary">Email Me</a>
       <a href="https://www.linkedin.com/in/adham-aladwash-8b3b8824a/" target="_blank" class="btn btn-ghost">LinkedIn</a>
       <a href="https://github.com/ADHAMALADWASH" target="_blank" class="btn btn-ghost">GitHub</a>
-      <a href="https://grabcad.com/adham.aladwash-2" target="_blank" class="btn btn-ghost">GrabCAD</a>
+      <a href="https://wa.me/201068228935" target="_blank" class="btn btn-ghost">WhatsApp</a>
     </div>
   </div>
 </section>
@@ -436,6 +436,10 @@ const experience = [
 ];
 
 const projects = [
+  { title: 'PureSlice — Automated Infrared Fruit Drying System', period: '',
+    description: 'Team-built 2.0 m infrared tunnel dehydrator for pre-treated strawberry slices. Six 250 W ceramic IR lamps in an insulated 70 × 35 × 50 cm chamber, closed-loop PID control (CH0102, K-type thermocouple, SSR-40 DA), and a WECON LX3V-0806MR PLC running a 4-stage, 2,420 s cycle from slicing to discharge.',
+    result: '40-minute drying · 55 °C ± 0.5 °C PID regulation',
+    tags: ['PLC','PID Control','WECON','Thermal Design','Industrial Automation'] },
   { title: '3-DOF Robotic Arm — ESP32 Wireless Control', period: 'Mar – May 2026',
     description: 'Real-time controllable 3-DOF arm via a custom web app and voice commands, no internet required thanks to Wi-Fi Access Point mode. ESP32 WebSocket server drives three servos with a safe home-position reset.',
     tags: ['ESP32','C++','WebSocket','IoT','Servo Control'], link: 'https://github.com/ADHAMALADWASH' },
@@ -476,7 +480,7 @@ const skillGroups = [
   { label: 'Programming', skills: ['Python','C','C++','SQL','Embedded C'] },
   { label: 'Data Science & AI', skills: ['Machine Learning','Deep Learning','Data Analysis','Pandas','NumPy','Scikit-Learn'] },
   { label: 'CAD & Mechanical', skills: ['SolidWorks','AutoCAD','3D Modeling','3D Printing','FluidSIM'] },
-  { label: 'Industrial Automation', skills: ['PLC Programming','Ladder Logic','Siemens TIA Portal','Schneider Electric','WECON','Kinco','Factory IO'] },
+  { label: 'Industrial Automation', skills: ['PLC Programming','Ladder Logic','PID Control','Siemens TIA Portal','Schneider Electric','WECON','Kinco','Factory IO'] },
   { label: 'Embedded & IoT', skills: ['ESP32','Arduino','WebSocket','IoT','Sensor Integration'] },
   { label: 'Automotive & EV', skills: ['Electric Vehicles','BMS','EV Powertrain','OBD Diagnostics','AC/DC Charging','Inverters'] }
 ];
